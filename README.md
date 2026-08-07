@@ -150,5 +150,4 @@ streamlit run app.py
 
 ## 👤 Author
 
-**Arpan** — System Engineer at TCS
-[LinkedIn](https://linkedin.com/in/your-profile) · [GitHub](https://github.com/YOUR_USERNAME)
+**Arpan** 
