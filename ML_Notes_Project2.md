@@ -1,5 +1,5 @@
 # 📚 ML Notes — Project 2: Spam Message Classifier
-**By Arpan | TCS System Engineer**
+**By Arpan **
 
 These notes cover every concept learned while building the Spam Classifier end-to-end.
 

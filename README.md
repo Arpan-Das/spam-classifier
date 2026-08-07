@@ -2,7 +2,7 @@
 
 A Natural Language Processing (NLP) web application that classifies SMS messages as spam or ham (not spam) using machine learning. Built end-to-end from text preprocessing to cloud deployment.
 
-🔗 **[Live Demo](https://your-app-url.streamlit.app)** ← replace with your URL
+🔗 **[Live Demo](https://spam-classifier-admwtwn8nnndmmrpmysfan.streamlit.app/)** ← replace with your URL
 
 ---
 
